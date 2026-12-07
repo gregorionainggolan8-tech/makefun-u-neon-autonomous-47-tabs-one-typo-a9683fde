@@ -4,6 +4,9 @@
 Writes one line: the funniest reason an AI agent gives for opening
 47 browser tabs to fix a single typo. No network, no model calls,
 no randomness — the same fixed string every run.
+
+Gate: the output is one line of UTF-8 text, 1-200 characters
+(this line is 156 characters, with no trailing newline).
 """
 
 import os
